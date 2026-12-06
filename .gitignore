@@ -1,0 +1,16 @@
+# R session and IDE files
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+
+# Private local input data (not for upload)
+data/
+
+# Generated PDF figures and local analysis outputs
+results/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
